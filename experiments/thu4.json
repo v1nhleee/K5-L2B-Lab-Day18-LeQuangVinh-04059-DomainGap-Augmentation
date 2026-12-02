@@ -1,0 +1,16 @@
+{
+    "note": "Dung offline style transfer FDA de muon mau anh that cho tap synth nham giam domain gap.",
+    "real": 1,
+    "synth": {
+        "count": 100
+    },
+    "augment": {},
+    "offline": {
+        "copies": 1,
+        "apply_to": "synth",
+        "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}

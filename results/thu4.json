@@ -1,0 +1,83 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dung offline style transfer FDA de muon mau anh that cho tap synth nham giam domain gap.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "cpu",
+  "train_seconds": 456,
+  "labels": "68615e2b2764",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 9,
+        "fp": 7,
+        "ap50": 41.4,
+        "recall": 31.0,
+        "precision": 56.2
+      },
+      "car": {
+        "support": 108,
+        "tp": 66,
+        "fp": 23,
+        "ap50": 63.6,
+        "recall": 61.1,
+        "precision": 74.2
+      },
+      "all": {
+        "support": 137,
+        "tp": 75,
+        "fp": 30,
+        "ap50": 52.5,
+        "recall": 54.7,
+        "precision": 71.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
